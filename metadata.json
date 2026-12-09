@@ -1,0 +1,6 @@
+{
+  "name": "HA Calendar+",
+  "description": "Extended calendar component for Home Assistant with cross-personnel event mapping, Outlook-style multi-tier reminders, changeable severity, and color coding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
